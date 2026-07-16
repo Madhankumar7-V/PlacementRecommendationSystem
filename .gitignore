@@ -1,8 +1,0 @@
-node_modules/
-.env
-dist/
-placement.db
-*.db
-placement.db-wal
-placement.db-shm
-.DS_Store
